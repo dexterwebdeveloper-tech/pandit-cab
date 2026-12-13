@@ -5,7 +5,7 @@ import "./BlogOne.css";
 const BlogOne = () => {
   const blogs = [
     {
-      image: "/images/keyword/11.jpg",
+      image: "/images/fleet/8.jpeg",
       category: "Cab Booking",
       title: "Pune To Mumbai Cabs",
       description:
@@ -13,7 +13,7 @@ const BlogOne = () => {
       link: "/pune-to-mumbai-cabs",
     },
     {
-      image: "/images/keyword/21.jpg",
+      image: "/images/fleet/3.jpeg",
       category: "Outstation Travel",
       title: "Corporate Cab Service In Pune",
       description:
@@ -21,7 +21,7 @@ const BlogOne = () => {
       link: "/corporate-cab-service-in-pune",
     },
     {
-      image: "/images/keyword/1.jpg",
+      image: "/images/fleet/1.avif",
       category: "Airport Transfers",
       title: "Pune Airport Taxi Cabs Service",
       description:

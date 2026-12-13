@@ -4682,3 +4682,735 @@ li{
   color: #fff;
   transform: translateY(-4px);
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* =========================================
+   PANDIT CABS - VEHICLE FLEET
+========================================= */
+
+.pandit-fleet {
+  --fleet-primary: #102d49;
+  --fleet-secondary: #ff681c;
+  --fleet-text: #60758b;
+  --fleet-border: #e2e8f0;
+  --fleet-background: #f5f7fa;
+
+  position: relative;
+  padding: 15px 0;
+  background: var(--fleet-background);
+  overflow: hidden;
+}
+
+.pandit-fleet *,
+.pandit-fleet *::before,
+.pandit-fleet *::after {
+  box-sizing: border-box;
+}
+
+.pandit-fleet > .container {
+  width: 100%;
+  max-width: 1440px;
+  padding-left: 20px;
+  padding-right: 20px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.pandit-fleet .section-title {
+  margin-bottom: 35px;
+}
+
+.pandit-fleet .section-title__tagline {
+  color: var(--fleet-secondary);
+}
+
+.pandit-fleet .section-title__title {
+  color: var(--fleet-primary);
+}
+
+.pandit-fleet__intro {
+  max-width: 760px;
+  margin: 15px auto 0;
+  color: var(--fleet-text);
+  font-size: 16px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+/* =========================================
+   SLIDER WRAPPER
+========================================= */
+
+.pandit-fleet__slider-wrapper {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  padding: 0 55px 20px;
+}
+
+.pandit-fleet__slider {
+  position: relative;
+  width: 100%;
+  min-width: 0;
+  padding: 5px 2px 45px !important;
+  overflow: hidden;
+}
+
+.pandit-fleet__slider .swiper-wrapper {
+  align-items: stretch;
+}
+
+.pandit-fleet__slider .swiper-slide {
+  display: flex;
+  height: auto;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+/* =========================================
+   VEHICLE CARD
+========================================= */
+
+.pandit-fleet__card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  min-width: 0;
+  height: 100%;
+  margin: 0;
+  background: #ffffff;
+  border: 1px solid var(--fleet-border);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(16, 45, 73, 0.035);
+  transition:
+    border-color 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.pandit-fleet__card:hover {
+  border-color: rgba(255, 104, 28, 0.5);
+  box-shadow: 0 6px 20px rgba(16, 45, 73, 0.08);
+}
+
+/* =========================================
+   VEHICLE IMAGE
+========================================= */
+
+.pandit-fleet__image-box {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  padding: 12px;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+.pandit-fleet__image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+  object-position: center;
+  transition: transform 0.4s ease;
+}
+
+.pandit-fleet__card:hover .pandit-fleet__image {
+  transform: scale(1.035);
+}
+
+/* VEHICLE CATEGORY */
+
+.pandit-fleet__category {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  z-index: 2;
+  padding: 7px 13px;
+  background: var(--fleet-primary);
+  color: #ffffff;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+/* =========================================
+   VEHICLE CONTENT
+========================================= */
+
+.pandit-fleet__content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  padding: 20px;
+}
+
+.pandit-fleet__title {
+  margin: 0 0 12px;
+  padding: 0;
+  color: var(--fleet-primary);
+  font-size: clamp(20px, 1.6vw, 25px);
+  font-weight: 700;
+  line-height: 1.35;
+  overflow-wrap: anywhere;
+}
+
+.pandit-fleet__description {
+  min-height: 76px;
+  margin: 0 0 18px;
+  padding: 0;
+  color: var(--fleet-text);
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.8;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   VEHICLE FEATURES
+========================================= */
+
+.pandit-fleet__features {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 15px 12px;
+  width: 100%;
+  min-width: 0;
+  margin: 0 0 20px;
+  padding: 18px 0;
+  border-top: 1px solid var(--fleet-border);
+  border-bottom: 1px solid var(--fleet-border);
+}
+
+.pandit-fleet__feature {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
+  width: 100%;
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  color: var(--fleet-primary);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.65;
+}
+
+/* PREVENT FEATURE ICON CUTTING */
+
+.pandit-fleet__feature-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 21px;
+  width: 21px;
+  min-width: 21px;
+  height: 23px;
+  margin: 0;
+  padding: 0;
+  color: var(--fleet-secondary);
+  font-size: 16px;
+  line-height: 1;
+  overflow: visible;
+}
+
+.pandit-fleet__feature-icon i {
+  display: inline-block;
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
+  line-height: 1;
+}
+
+/* PREVENT FEATURE TEXT CUTTING */
+
+.pandit-fleet__feature-text {
+  display: block;
+  flex: 1;
+  min-width: 0;
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  text-overflow: clip;
+  line-height: 1.65;
+}
+
+/* =========================================
+   BOOKING BUTTONS
+========================================= */
+
+.pandit-fleet__actions {
+  display: flex;
+  align-items: stretch;
+  gap: 10px;
+  width: 100%;
+  min-width: 0;
+  margin-top: auto;
+  padding-top: 5px;
+}
+
+.pandit-fleet__book {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex: 1;
+  gap: 10px;
+  min-width: 0;
+  min-height: 48px;
+  padding: 12px 10px;
+  background: var(--fleet-secondary);
+  color: #ffffff !important;
+  border: 1px solid var(--fleet-secondary);
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  line-height: 1.4;
+  text-decoration: none !important;
+  transition: all 0.3s ease;
+}
+
+.pandit-fleet__book span {
+  white-space: nowrap;
+}
+
+.pandit-fleet__book i {
+  flex-shrink: 0;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.pandit-fleet__book:hover {
+  background: var(--fleet-primary);
+  border-color: var(--fleet-primary);
+  color: #ffffff !important;
+}
+
+.pandit-fleet__call {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 48px;
+  width: 48px;
+  min-width: 48px;
+  min-height: 48px;
+  padding: 0;
+  background: var(--fleet-primary);
+  color: #ffffff !important;
+  border: 1px solid var(--fleet-primary);
+  border-radius: 8px;
+  font-size: 17px;
+  text-decoration: none !important;
+  transition: all 0.3s ease;
+}
+
+.pandit-fleet__call:hover {
+  background: var(--fleet-secondary);
+  border-color: var(--fleet-secondary);
+  color: #ffffff !important;
+}
+
+/* =========================================
+   CUSTOM SLIDER NAVIGATION
+   COMPLETELY OUTSIDE VEHICLE CARDS
+========================================= */
+
+.pandit-fleet__nav {
+  position: absolute;
+  top: calc(50% - 32px);
+  transform: translateY(-50%);
+  z-index: 20;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 40px;
+  height: 40px;
+  min-width: 40px;
+  padding: 0;
+  margin: 0;
+
+  background: #ffffff;
+  color: var(--fleet-primary);
+  border: 1px solid var(--fleet-border);
+  border-radius: 50%;
+  box-shadow: 0 3px 10px rgba(16, 45, 73, 0.08);
+
+  cursor: pointer;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.pandit-fleet__prev {
+  left: 0;
+}
+
+.pandit-fleet__next {
+  right: 0;
+}
+
+.pandit-fleet__nav svg {
+  display: block;
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  pointer-events: none;
+}
+
+.pandit-fleet__nav:hover {
+  background: var(--fleet-secondary);
+  border-color: var(--fleet-secondary);
+  color: #ffffff;
+}
+
+/* REMOVE OLD SWIPER NAVIGATION */
+
+.pandit-fleet .swiper-button-prev,
+.pandit-fleet .swiper-button-next {
+  display: none !important;
+}
+
+/* =========================================
+   SLIDER PAGINATION
+========================================= */
+
+.pandit-fleet__slider .swiper-pagination {
+  position: absolute;
+  left: 0 !important;
+  bottom: 5px !important;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 100% !important;
+  min-height: 20px;
+  padding: 0;
+  margin: 0;
+}
+
+.pandit-fleet__slider .swiper-pagination-bullet {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  margin: 0 !important;
+  padding: 0;
+  border-radius: 20px;
+  background: #c0cbd6;
+  opacity: 1;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.pandit-fleet__slider .swiper-pagination-bullet-active {
+  width: 24px;
+  background: var(--fleet-secondary);
+  opacity: 1;
+}
+
+/* AUTOPLAY PAUSE / PLAY */
+
+.pandit-fleet__autoplay {
+  position: absolute;
+  right: 55px;
+  bottom: 19px;
+  z-index: 21;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  padding: 0;
+  background: #ffffff;
+  color: var(--fleet-primary);
+  border: 1px solid var(--fleet-border);
+  border-radius: 50%;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.pandit-fleet__nav:focus-visible,
+.pandit-fleet__autoplay:focus-visible,
+.pandit-fleet__book:focus-visible,
+.pandit-fleet__call:focus-visible {
+  outline: 2px solid var(--fleet-secondary);
+  outline-offset: 3px;
+}
+
+/* =========================================
+   LARGE DESKTOP
+========================================= */
+
+@media (min-width: 1400px) {
+  .pandit-fleet__content {
+    padding: 24px;
+  }
+
+  .pandit-fleet__description {
+    font-size: 15px;
+  }
+
+  .pandit-fleet__feature {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   SMALL DESKTOP
+========================================= */
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .pandit-fleet__slider-wrapper {
+    padding-left: 45px;
+    padding-right: 45px;
+  }
+
+  .pandit-fleet__nav {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+  }
+
+  .pandit-fleet__content {
+    padding: 16px;
+  }
+
+  .pandit-fleet__features {
+    gap: 12px 8px;
+  }
+
+  .pandit-fleet__feature {
+    font-size: 12px;
+    gap: 6px;
+  }
+
+  .pandit-fleet__autoplay {
+    right: 45px;
+  }
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 991px) {
+  .pandit-fleet {
+    padding: 55px 0;
+  }
+
+  .pandit-fleet__slider-wrapper {
+    padding-left: 45px;
+    padding-right: 45px;
+  }
+
+  .pandit-fleet__nav {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+  }
+
+  .pandit-fleet__content {
+    padding: 18px;
+  }
+
+  .pandit-fleet__autoplay {
+    right: 45px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 767px) {
+  .pandit-fleet {
+    padding: 40px 0;
+  }
+
+  .pandit-fleet > .container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+
+  .pandit-fleet .section-title {
+    margin-bottom: 25px;
+  }
+
+  .pandit-fleet__intro {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+
+  .pandit-fleet__slider-wrapper {
+    padding: 0 0 45px;
+  }
+
+  .pandit-fleet__slider {
+    padding: 3px 1px 35px !important;
+  }
+
+  .pandit-fleet__card {
+    border-radius: 12px;
+  }
+
+  .pandit-fleet__image-box {
+    aspect-ratio: 16 / 10;
+    padding: 10px;
+  }
+
+  .pandit-fleet__content {
+    padding: 18px;
+  }
+
+  .pandit-fleet__title {
+    font-size: 22px;
+  }
+
+  .pandit-fleet__description {
+    min-height: auto;
+    font-size: 14px;
+  }
+
+  .pandit-fleet__features {
+    gap: 14px 10px;
+  }
+
+  .pandit-fleet__feature {
+    font-size: 13px;
+  }
+
+  /* MOBILE ARROWS BELOW CARDS */
+
+  .pandit-fleet__nav {
+    top: auto;
+    bottom: 0;
+    transform: none;
+    width: 36px;
+    height: 36px;
+    min-width: 36px;
+  }
+
+  .pandit-fleet__prev {
+    left: calc(50% - 45px);
+  }
+
+  .pandit-fleet__next {
+    right: calc(50% - 45px);
+  }
+
+  .pandit-fleet__autoplay {
+    right: 0;
+    bottom: 4px;
+  }
+
+  .pandit-fleet__slider .swiper-pagination {
+    bottom: 3px !important;
+  }
+
+  .pandit-fleet__book {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   EXTRA SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+  .pandit-fleet__content {
+    padding: 14px;
+  }
+
+  .pandit-fleet__features {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 12px;
+  }
+
+  .pandit-fleet__feature {
+    font-size: 13px;
+  }
+
+  .pandit-fleet__book {
+    gap: 7px;
+    font-size: 13px;
+  }
+
+  .pandit-fleet__call {
+    flex-basis: 44px;
+    width: 44px;
+    min-width: 44px;
+  }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+  .pandit-fleet *,
+  .pandit-fleet *::before,
+  .pandit-fleet *::after {
+    transition-duration: 0.01ms !important;
+  }
+}
